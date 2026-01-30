@@ -1,0 +1,38 @@
+# Build output
+bin/
+obj/
+out/
+
+# User-specific files
+*.user
+*.userosscache
+*.suo
+
+# Visual Studio
+.vs/
+*.vshost.*
+launchSettings.json
+
+# Environment and secrets
+appsettings.json
+appsettings.Development.json
+appsettings.Production.json
+!appsettings.Example.json
+
+# NuGet
+*.nupkg
+packages/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+
+# Test results
+TestResults/

@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//c/Users/user/Desktop/IDS Intern/OnlineLearningPlatformReal.API/OnlineLearningPlatformReal.API/**)",
+      "Bash(grep:*)",
+      "Bash(dotnet ef migrations add:*)",
+      "Bash(dotnet ef database update:*)",
+      "Bash(npm run build:*)",
+      "Bash(dotnet build:*)"
+    ],
+    "additionalDirectories": [
+      "c:\\Users\\user\\Desktop\\IDS Intern\\OnlineLearningPlatformReal.API\\OnlineLearningPlatformReal.API\\Controllers"
+    ]
+  }
+}
